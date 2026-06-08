@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductor de Video</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .contenedor {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            max-width: 800px;
+            width: 90%;
+            text-align: center;
+        }
+
+        .mensaje {
+            margin-bottom: 20px;
+        }
+
+        .mensaje h2 {
+            color: #333;
+        }
+
+        .mensaje p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        #videoContainer {
+            display: none;
+            margin-top: 20px;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contenedor">
+    <div id="mensaje" class="mensaje">
+        <h2>Antes de reproducir el video</h2>
+        <p>
+            Este video es largo, así que escúchalo en un momento en que puedas verlo completo.
+        </p>
+        <button onclick="mostrarVideo()">Entendido, reproducir video</button>
+    </div>
+
+    <div id="videoContainer">
+        <video controls>
+            <source src="YouCut_20260607_182137044.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video.
+        </video>
+    </div>
+</div>
+
+<script>
+    function mostrarVideo() {
+        document.getElementById("mensaje").style.display = "none";
+        document.getElementById("videoContainer").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
